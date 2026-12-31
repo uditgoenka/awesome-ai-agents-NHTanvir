@@ -1,0 +1,10 @@
+name = "Elegant Life Discount Calculator"
+url = "https://elegantlifeguides.com/calculators/discount-calculator.html"
+kind = "product"
+category = "personal-productivity"
+blurb = "Free browser discount calculator that shows the sale price, amount saved and effective discount, with its method and a worked example and no sign-up."
+pick_when = "You want to check a sale price and saving quickly, for example 25% off 80 gives a final price of 60 and a saving of 20."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = false
